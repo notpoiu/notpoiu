@@ -4,8 +4,8 @@
   </a>
 </div>
 
-### Hi im upio 👋
+### Hi, I'm upio 👋
 
-I'm a mediocre and mostly **self taught programmer**.
+I'm a mediocre and mostly **self-taught programmer**.
 
-I would greatly appreciate if you star ⭐ any repo you found useful or interesting
+I would greatly appreciate it if you starred ⭐ any repo you found useful or interesting.
